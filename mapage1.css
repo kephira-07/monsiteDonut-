@@ -1,0 +1,155 @@
+a{
+    text-decoration: none;
+}
+ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+}
+
+.tete{
+    background: url(donuts-8589792_1280\ \(1\).jpg) center/cover;
+    height: 150px;
+    padding: 50px;
+    text-align: center;
+    justify-items: center;
+}
+.tete div{   
+  background-color: rgba(3, 3, 3, 0.332);
+ padding: 15px;
+ }
+.tail{
+    font-size: 1.5em;
+    color: white;
+    font-family: Verdana;
+    display: block;
+}
+.tai{
+    font-size: x-small;
+    color: white;
+}
+.ta{
+    border-radius: 10px;
+    background-color: rgb(255, 127, 80) ;
+    border: none;
+    color: aliceblue;
+}
+.no{
+    border-radius: 10px;
+    border-color: rgba(235, 172, 11, 0.838);
+    background-color: aliceblue;
+   
+    
+} 
+a{
+    color: darkgoldenrod;
+}
+.none{
+    color: black;
+}
+.debut{
+    font-family: Verdana;
+}
+
+
+section{
+    padding: 50px;
+    height: 550px;
+    background-color:rgba(255, 255, 255, 0.7);
+    display:grid;
+     grid-template-columns: repeat(3, minmax(100px,250px));
+     grid-template-rows: repeat(2,minmax(150px,200px));
+     gap: 10px;
+    place-content: center;
+  
+
+} 
+.cellule{
+    content: normal;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    position: relative;
+    padding: 5px;
+    background-color:white;
+}
+p{
+   margin-top: 0;
+}
+.cellule img{
+    width: 100%;
+    border-radius: 5px;
+
+}
+.titre{
+   text-align: center;
+   font-family: Arial, Helvetica, sans-serif;
+   text-transform: capitalize;  
+   font-weight: 200;
+   color: rgb(241, 104, 6);
+}
+.speciales{
+    height:300px; 
+    text-align: center;
+    padding-top: 50px;
+}
+
+.speciales div{
+    width:  250px;
+  height: 100px;
+    margin: 10px;
+    border: 1px solid;
+    display:inline-flex;
+   align-items: center;
+   justify-content: center;
+   background-color: rgb(245, 144, 13);
+   border-radius: 10px;
+   transition: 0.3s;
+
+}
+.offrebut:hover{
+    transform: scale(1.1);
+}
+.mini{
+    font-size: x-small;
+    display: block;
+    justify-self: center;
+    
+}
+form{
+     align-items: center;
+   justify-self: center;
+    height: 350px;
+    width: 400px;
+}
+textarea{
+    resize: none;
+    font-family: Arial, Helvetica;
+}
+footer{
+    background-color: rgba(65, 54, 94, 0.897);
+    color: white;
+    padding: 50px;
+}
+footer div p{
+    text-decoration: underline rgb(236, 18, 18);
+}
+.final{
+    font-family: Arial, sans-serif;
+    font-size: 0.8em;
+}
+body{
+    background-color: rgba(241, 230, 208, 0.222);
+}
+fieldset{
+    background-color: rgb(250, 250, 250);
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fade-in {
+  animation: fadeIn 1.2s ease-out forwards;
+  opacity: 0; /* pour éviter l'affichage avant l'animation */
+}
