@@ -1,6 +1,17 @@
-  window.onload = function() {
-    alert("les meilleurs donuts de la capitale");
-  };
+  // window.onload = function() {
+  //   alert("les meilleurs donuts de la capitale");
+  // };
+   const navbar =document.querySelector("nav");
+   let valeurlast = 0;
+  window.addEventListener("scroll",()=>{
+       if (window.scrollY > valeurlast){
+        navbar.style.top="-100px";
+       }
+       else{
+         navbar.style.top = 0;
+       }
+       valeurlast = window.scrollY;
+  })
   function valideForm() {
     // Validation du formulaire
     const name = document.forms["contactForm"]["name"].value;
