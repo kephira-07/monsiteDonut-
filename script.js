@@ -1,49 +1,61 @@
-// Gestion du menu de navigation au scroll
+// --- 1. GESTION DE LA BARRE DE NAVIGATION AU SCROLL ---
 const navbar = document.querySelector("nav");
 let valeurlast = 0;
 
 window.addEventListener("scroll", () => {
-    if (window.scrollY > valeurlast && window.scrollY > 100) {
-        navbar.style.top = "-100px"; // Cache la barre quand on descend
+    // Si on descend de plus de 150px, on cache le menu pour libérer de la place
+    if (window.scrollY > valeurlast && window.scrollY > 150) {
+        navbar.style.top = "-120px";
     } else {
-        navbar.style.top = "0"; // Réapparaît quand on remonte
+        // Si on remonte, le menu réapparaît
+        navbar.style.top = "0";
     }
     valeurlast = window.scrollY;
 });
 
-// Validation du formulaire de contact
+// --- 2. VALIDATION DU FORMULAIRE DE CONTACT ---
 function valideForm() {
-    const name = document.forms["contactForm"]["name"].value;
-    const email = document.forms["contactForm"]["email"].value; 
-    const message = document.forms["contactForm"]["message"].value;
+    const name = document.forms["contactForm"]["name"].value.trim();
+    const email = document.forms["contactForm"]["email"].value.trim(); 
+    const message = document.forms["contactForm"]["message"].value.trim();
 
-    if (name.trim() === "" || email.trim() === "" || message.trim() === "") {
-        alert("Veuillez remplir tous les champs.");
+    if (name === "" || email === "" || message === "") {
+        alert("Oups ! Veuillez remplir tous les champs du formulaire. 🍩");
         return false;
     }
 
+    // Expression régulière pour vérifier la structure d'un email
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailPattern.test(email)) {
         alert("Veuillez entrer une adresse email valide.");
         return false;
     }
 
-    alert("Formulaire soumis avec succès !");
+    alert("Formulaire soumis avec succès ! Merci pour votre message. ✨");
     return true;
 }
 
-// Animation au défilement (Intersection Observer)
-const elements = document.querySelectorAll('.fade-in');
+// --- 3. ANIMATION AU SCROLL INTERSECTION OBSERVER ---
+const elementsAAnimer = document.querySelectorAll('.fade-in');
 
-const observer = new IntersectionObserver((entries) => {
+const optionsObserver = {
+    root: null,          // Utilise le viewport du navigateur
+    threshold: 0.15,     // Déclenche l'animation quand 15% de l'élément est visible
+    rootMargin: "0px"
+};
+
+const scrollObserver = new IntersectionObserver((entries, observer) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.classList.add('visible'); // Ajoute la classe CSS pour déclencher l'animation
-            observer.unobserve(entry.target); // Optionnel : arrête d'observer une fois animé
+            // On ajoute la classe "active" définie dans le CSS pour lancer le fadeIn
+            entry.target.classList.add('active');
+            // Une fois animé, on arrête de l'observer pour de meilleures performances
+            observer.unobserve(entry.target);
         }
     });
-}, { threshold: 0.1 });
+}, optionsObserver);
 
-elements.forEach(el => {
-    observer.observe(el);
+// On attache l'observateur à tous nos éléments ciblés
+elementsAAnimer.forEach(element => {
+    scrollObserver.observe(element);
 });

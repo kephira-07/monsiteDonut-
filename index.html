@@ -3,91 +3,150 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Donuts Gourmands</title>
+    <title>Donuts Sucrés & Artisanaux</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
     <header>
         <nav class="navigation-bar">
             <ul>
-                <li><span class="debut">Donuts</span></li>
+                <li><span class="logo">Donuts 💕</span></li>
                 <li class="nav-links">
-                    <a href="#" class="none">Menu</a>
-                    <a href="#" class="none">Offres</a>
-                    <a href="#" class="none">Desserts</a>
-                    <a href="#" class="none">Contact</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#offres">Offres</a>
+                    <a href="#histoire">Notre Histoire</a>
+                    <a href="#avis">Avis</a>
+                    <a href="#contact">Contact</a>
                 </li>
-                <li><button class="no">Commencer</button></li>
+                <li><a href="#menu" class="btn-nav">Commencer</a></li>
             </ul>
         </nav>
         
-        <div class="tete">
-            <div class="dii">
-                <span class="tail">Les meilleurs donuts faits maison.</span>
-                <span class="tai">Offrez-vous un moment de douceur avec nos donuts artisanaux.</span>
+        <div class="hero-section">
+            <div class="hero-content fade-in">
+                <span class="hero-title">Les meilleurs donuts faits maison.</span>
+                <span class="hero-subtitle">Offrez-vous un moment de douceur avec nos donuts artisanaux.</span>
                 <br><br>
-                <button class="ta">Voir le menu</button>
+                <a href="#menu" class="btn-principal">Voir le menu</a>
             </div>
         </div>
     </header>
 
     <main>
-        <section class="menu-section">
+        <section id="menu" class="section-container">
             <h1 class="titre fade-in">Nos donuts proposés</h1>
-            <div class="cont">
-                <div class="cellule">
-                    <div class="donuts"><img src="assets/image_fx_ (1).jpg" alt="Donut classique"></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-                <div class="cellule">
-                    <div class="donuts"><img src="assets/image_fx_ (2).jpg" alt="Donut chocolat"></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-                <div class="cellule">
-                    <div class="donuts"><img src="assets/image_fx_ (3).jpg" alt="Donut fraise"></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-                <div class="cellule">
-                    <div class="donuts"><img src="assets/image_fx_ (4).jpg" alt="Donut vanille"></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-                <div class="cellule">
-                    <div class="donuts"><img src="assets/image_fx_ (5).jpg" alt="Donut caramel"></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-                <div class="cellule">
-                    <div class="donuts"><img src="assets/image_fx_ (6).jpg" alt="Donut spécial"></div>
-                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
-                </div>
-            </div>
-        </section>
-
-        <section class="speciales">
-            <h2 class="titre fade-in">Offres spéciales</h2>
-            <span class="mini">Profitez de nos meilleures promotions du mois</span>
-            <div class="pak">
-                <div class="offrebut">Nos packs gourmands</div>
-                <div class="offrebut">Nos fêtes sucrées</div>
-            </div>
-        </section>
-
-        <section class="contact-section">
-            <h3 class="titre fade-in">Nous contacter</h3>
-            <span class="mini">Vous avez des questions ou des commentaires ? Remplissez le formulaire ci-dessous.</span>
+            <p class="sous-titre fade-in">Découvrez nos créations préparées chaque matin avec amour.</p>
             
-            <div class="form-container">
+            <div class="grid-donuts">
+                <div class="card-donut fade-in">
+                    <div class="img-wrapper"><img src="assets/image_fx_ (1).jpg" alt="Donut Fraise"></div>
+                    <h3>Le Rose Poudré</h3>
+                    <p>Glaçage à la fraise sauvage et éclats de meringue.</p>
+                    <span class="prix">3,50 €</span>
+                </div>
+                <div class="card-donut fade-in">
+                    <div class="img-wrapper"><img src="assets/image_fx_ (2).jpg" alt="Donut Chocolat"></div>
+                    <h3>Choco-Noisette</h3>
+                    <p>Chocolat noir intense et éclats de noisettes torréfiées.</p>
+                    <span class="prix">3,80 €</span>
+                </div>
+                <div class="card-donut fade-in">
+                    <div class="img-wrapper"><img src="assets/image_fx_ (3).jpg" alt="Donut Caramel"></div>
+                    <h3>Caramel Fondant</h3>
+                    <p>Cœur coulant au caramel au beurre salé fait maison.</p>
+                    <span class="prix">4,00 €</span>
+                </div>
+                <div class="card-donut fade-in">
+                    <div class="img-wrapper"><img src="assets/image_fx_ (4).jpg" alt="Donut Spéculoos"></div>
+                    <h3>Le Spéculoos</h3>
+                    <p>Crème de spéculoos et brisures de biscuits croquants.</p>
+                    <span class="prix">3,80 €</span>
+                </div>
+                <div class="card-donut fade-in">
+                    <div class="img-wrapper"><img src="assets/image_fx_ (5).jpg" alt="Donut Vanille"></div>
+                    <h3>Vanille des Îles</h3>
+                    <p>Gousse de vanille Bourbon et sucre glace fin.</p>
+                    <span class="prix">3,20 €</span>
+                </div>
+                <div class="card-donut fade-in">
+                    <div class="img-wrapper"><img src="assets/image_fx_ (6).jpg" alt="Donut Pistache"></div>
+                    <h3>Pistache Gourmande</h3>
+                    <p>Glaçage pistache et éclats de pistaches grillées.</p>
+                    <span class="prix">4,20 €</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="offres" class="section-container bg-pink-light">
+            <h2 class="titre fade-in">Offres Spéciales</h2>
+            <span class="mini fade-in">Profitez de nos meilleures promotions du mois</span>
+            
+            <div class="container-offres">
+                <div class="card-offre fade-in">
+                    <h3>Box Gourmande 📦</h3>
+                    <p>4 donuts au choix + 2 boissons pour partager un moment complice.</p>
+                    <span class="prix-offre">14,90 €</span>
+                </div>
+                <div class="card-offre fade-in">
+                    <h3>Fête Sucrée 🎉</h3>
+                    <p>Une boîte géante de 12 mini-donuts pour tous vos événements.</p>
+                    <span class="prix-offre">24,90 €</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="histoire" class="section-container">
+            <div class="histoire-wrapper">
+                <div class="histoire-texte fade-in">
+                    <h2 class="titre-gauche">Notre Histoire</h2>
+                    <p>Tout a commencé dans une petite cuisine familiale avec une idée simple : redonner au donut ses lettres de noblesse. Pas de produits industriels chez nous !</p>
+                    <p>Nos pâtes reposent pendant 24 heures pour garantir un moelleux incomparable, et tous nos glaçages sont réalisés à base de vrais fruits et de chocolats de qualité supérieure.</p>
+                </div>
+                <div class="histoire-img fade-in">
+                    <div class="img-frame">
+                        <img src="assets/image_fx_ (12).jpg" alt="Notre atelier artisan">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="avis" class="section-container bg-pink-light">
+            <h2 class="titre fade-in">Ce que disent nos gourmands</h2>
+            <div class="container-avis">
+                <div class="card-avis fade-in">
+                    <p class="texte-avis">"Les meilleurs de la ville ! Le donut au caramel est un pur chef-d'œuvre de gourmandise."</p>
+                    <h4>- Amandine R.</h4>
+                    <span class="etoiles">⭐⭐⭐⭐⭐</span>
+                </div>
+                <div class="card-avis fade-in">
+                    <p class="texte-avis">"Une texture tellement légère et aérienne... On sent tout de suite la différence du fait maison."</p>
+                    <h4>- Lucas M.</h4>
+                    <span class="etoiles">⭐⭐⭐⭐⭐</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section-container">
+            <h3 class="titre fade-in">Nous contacter</h3>
+            <span class="mini fade-in">Une question ? Une commande spéciale ? Écrivez-nous !</span> 
+            
+            <div class="form-wrapper fade-in">
                 <form action="#" name="contactForm" onsubmit="return valideForm()">
                     <fieldset>
-                        <label for="name">Nom :</label>
-                        <input type="text" name="name" id="name" placeholder="Votre nom">
-
-                        <label for="email">Email :</label>
-                        <input type="email" name="email" id="email" placeholder="Votre email">
-
-                        <label for="message">Message :</label>
-                        <textarea name="message" id="message" placeholder="Votre message" rows="5"></textarea>
-
-                        <button type="submit" id="envoi">Envoyer</button>
+                        <div class="form-group">
+                            <label for="name">Nom :</label>
+                            <input type="text" name="name" id="name" placeholder="Votre nom">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email :</label>
+                            <input type="email" name="email" id="email" placeholder="Votre email">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message :</label>
+                            <textarea name="message" id="message" placeholder="Votre doux message..." rows="5"></textarea>
+                        </div>
+                        <button type="submit" id="envoi">Envoyer le message</button>
                     </fieldset>
                 </form>
             </div>
@@ -95,24 +154,27 @@
     </main>
 
     <footer>
-        <ul>
-            <li>
-                <p>À propos</p>
-                <div class="final">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
-            </li>
-            <li>
-                <p>Liens utiles</p>
-                <div class="final">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
-            </li>
-            <li>
-                <p>Contact</p>
-                <div class="final">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
-            </li>
-            <li>
-                <p>Suivez-nous</p>
-                <div class="final">Lorem ipsum dolor sit amet consectetur adipisicing elit.</div>
-            </li>
-        </ul>
+        <div class="footer-content">
+            <div class="footer-box">
+                <h4>À propos</h4>
+                <p>Votre adresse douceur préférée, spécialisée dans la création de donuts artisanaux uniques.</p>
+            </div>
+            <div class="footer-box">
+                <h4>Liens utiles</h4>
+                <p><a href="#menu">Le Menu</a><br><a href="#offres">Les Packs</a><br><a href="#histoire">L'Équipe</a></p>
+            </div>
+            <div class="footer-box">
+                <h4>Horaires</h4>
+                <p>Du Mardi au Samedi<br>De 08h00 à 19h00</p>
+            </div>
+            <div class="footer-box">
+                <h4>Suivez-nous</h4>
+                <p>📸 @DonutsDouceur<br>TikTok : @DonutsArtisanaux</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Donuts Douceur. Fait maison avec amour.</p>
+        </div>
     </footer> 
 
     <script src="script.js"></script>           
