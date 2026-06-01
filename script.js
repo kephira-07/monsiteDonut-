@@ -1,29 +1,27 @@
-  // window.onload = function() {
-  //   alert("les meilleurs donuts de la capitale");
-  // };
-   const navbar =document.querySelector("nav");
-   let valeurlast = 0;
-  window.addEventListener("scroll",()=>{
-       if (window.scrollY > valeurlast){
-        navbar.style.top="-100px";
-       }
-       else{
-         navbar.style.top = 0;
-       }
-       valeurlast = window.scrollY;
-  })
-  function valideForm() {
-    // Validation du formulaire
+// Gestion du menu de navigation au scroll
+const navbar = document.querySelector("nav");
+let valeurlast = 0;
+
+window.addEventListener("scroll", () => {
+    if (window.scrollY > valeurlast && window.scrollY > 100) {
+        navbar.style.top = "-100px"; // Cache la barre quand on descend
+    } else {
+        navbar.style.top = "0"; // Réapparaît quand on remonte
+    }
+    valeurlast = window.scrollY;
+});
+
+// Validation du formulaire de contact
+function valideForm() {
     const name = document.forms["contactForm"]["name"].value;
     const email = document.forms["contactForm"]["email"].value; 
     const message = document.forms["contactForm"]["message"].value;
 
-    if (name === "" || email === "" || message === "") {
+    if (name.trim() === "" || email.trim() === "" || message.trim() === "") {
         alert("Veuillez remplir tous les champs.");
         return false;
     }
 
-    // Validation de l'email
     const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!emailPattern.test(email)) {
         alert("Veuillez entrer une adresse email valide.");
@@ -34,20 +32,18 @@
     return true;
 }
 
-  const elements = document.querySelectorAll('.fade-in');
+// Animation au défilement (Intersection Observer)
+const elements = document.querySelectorAll('.fade-in');
 
-  const observer = new IntersectionObserver((entries) => {
+const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = 1;
-        entry.target.style.animationPlayState = 'running';
-      }
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible'); // Ajoute la classe CSS pour déclencher l'animation
+            observer.unobserve(entry.target); // Optionnel : arrête d'observer une fois animé
+        }
     });
-  }, { threshold: 0.1 });
+}, { threshold: 0.1 });
 
-  elements.forEach(el => {
-    el.style.animationPlayState = 'paused';
+elements.forEach(el => {
     observer.observe(el);
-  });
-
-
+});
