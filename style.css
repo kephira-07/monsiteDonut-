@@ -1,21 +1,21 @@
-/* --- VARIABLES DE COULEURS & CONFIGURATION --- */
+/* --- CONFIGURATION DU THÈME (ROSE & BLANC CLAIR) --- */
 :root {
-    --rose-principal: #ff6584;     /* Rose vif pour boutons, liens et accents */
-    --rose-sombre: #d13d5d;        /* Rose foncé pour les survols (:hover) */
-    --rose-clair: #fff0f3;         /* Rose très doux pour les fonds alternés */
-    --blanc-pur: #fcf8f9;          /* Notre blanc clair/lumineux pour le fond général */
-    --texte-sombre: #2d2123;       /* Marron/gris très foncé doux pour le texte */
-    --gris-texte: #6b5c5e;
+    --rose-pop: #ff477e;         /* Rose moderne et dynamique */
+    --rose-hover: #ff1453;       /* Rose plus vif au survol */
+    --rose-pastel: #fff0f3;      /* Fond rose très clair */
+    --blanc-lumineux: #fdfbfc;   /* Blanc pur texturé */
+    --dark-grey: #1f1a1b;        /* Texte très sombre pour une lecture parfaite */
+    --light-grey: #5c5355;
 }
 
 html {
-    scroll-behavior: smooth; /* Permet le défilement fluide lors du clic sur les liens */
+    scroll-behavior: smooth; /* Permet la navigation interne fluide */
 }
 
 body {
-    background-color: var(--blanc-pur);
-    color: var(--texte-sombre);
-    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--blanc-lumineux);
+    color: var(--dark-grey);
+    font-family: 'Poppins', 'Segoe UI', system-ui, sans-serif;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -23,15 +23,15 @@ body {
 
 a {
     text-decoration: none;
-    transition: color 0.3s ease;
+    transition: all 0.3s ease;
 }
 
-/* --- NAV BAR --- */
+/* --- BARRE DE NAVIGATION (FIXE) --- */
 .navigation-bar {
     position: fixed;
     width: 100%;
-    background-color: rgba(254, 243, 245, 0.95);
-    box-shadow: 0 2px 10px rgba(255, 101, 132, 0.1);
+    background-color: rgba(253, 251, 252, 0.96);
+    box-shadow: 0 2px 15px rgba(255, 71, 126, 0.08);
     transition: top 0.4s ease;
     z-index: 100;
     top: 0;
@@ -47,41 +47,40 @@ a {
 }
 
 .logo {
-    font-family: Verdana, sans-serif;
-    font-weight: bold;
+    font-weight: 800;
     font-size: 1.4em;
-    color: var(--rose-principal);
+    color: var(--rose-pop);
+    letter-spacing: -0.5px;
 }
 
 .nav-links a {
-    color: var(--texte-sombre);
+    color: var(--dark-grey);
     margin: 0 15px;
     font-weight: 600;
 }
 
 .nav-links a:hover {
-    color: var(--rose-principal);
+    color: var(--rose-pop);
 }
 
 .btn-nav {
-    border-radius: 20px;
-    border: 2px solid var(--rose-principal);
-    background-color: transparent;
-    color: var(--rose-principal) !important;
-    padding: 6px 18px;
+    border-radius: 25px;
+    background-color: var(--rose-pop);
+    color: white !important;
+    padding: 8px 20px;
     font-weight: bold;
 }
 
 .btn-nav:hover {
-    background-color: var(--rose-principal);
-    color: white !important;
+    background-color: var(--rose-hover);
+    box-shadow: 0 4px 12px rgba(255, 71, 126, 0.3);
 }
 
-/* --- HERO SECTION (ACCUEIL) --- */
+/* --- BANNIÈRE D'ACCUEIL (HERO) --- */
 .hero-section {
-    background: linear-gradient(rgba(252, 248, 249, 0.4), rgba(252, 248, 249, 0.7)), 
+    background: linear-gradient(rgba(253, 251, 252, 0.3), rgba(253, 251, 252, 0.6)), 
                 url('assets/donuts-8589792_1280 (1).jpg') center/cover no-repeat;
-    height: 80vh;
+    height: 75vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -90,107 +89,111 @@ a {
 }
 
 .hero-content {   
-    background-color: rgba(252, 248, 249, 0.9);
-    border: 1px solid rgba(255, 101, 132, 0.2);
-    width: 80vw;
-    max-width: 650px;
-    padding: 40px 20px;
-    border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    background-color: rgba(253, 251, 252, 0.95);
+    border: 1px solid rgba(255, 71, 126, 0.15);
+    width: 85vw;
+    max-width: 600px;
+    padding: 50px 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.06);
 }
 
 .hero-title {
-    font-size: 2.2em;
-    font-family: Verdana, sans-serif;
-    font-weight: bold;
+    font-size: 2.6em;
+    font-weight: 800;
     display: block;
-    color: var(--rose-principal);
+    color: var(--rose-pop);
     margin-bottom: 15px;
 }
 
 .hero-subtitle {
     font-size: 1.1em;
-    color: var(--gris-texte);
+    color: var(--light-grey);
     display: block;
-    margin-bottom: 25px;
+    margin-bottom: 30px;
 }
 
 .btn-principal {
-    border-radius: 25px;
-    background-color: var(--rose-principal);
+    border-radius: 30px;
+    background-color: var(--rose-pop);
     color: white;
-    padding: 12px 30px;
+    padding: 14px 35px;
     font-weight: bold;
-    box-shadow: 0 4px 15px rgba(255, 101, 132, 0.3);
+    box-shadow: 0 5px 18px rgba(255, 71, 126, 0.3);
 }
 
 .btn-principal:hover {
-    background-color: var(--rose-sombre);
+    background-color: var(--rose-hover);
     transform: translateY(-2px);
 }
 
-/* --- STRUCTURES SECTIONS --- */
+/* --- INTEGRATION DES SECTIONS --- */
 .section-container {
-    padding: 80px 20px;
+    padding: 90px 20px;
     max-width: 1200px;
     margin: 0 auto;
+    box-sizing: border-box;
 }
 
 .bg-pink-light {
-    background-color: var(--rose-clair);
+    background-color: var(--rose-pastel);
     max-width: 100%;
 }
 
 .titre {
     text-align: center;
-    font-size: 2.5em;
-    color: var(--rose-principal);
+    font-size: 2.6em;
+    font-weight: 800;
+    color: var(--rose-pop);
     margin-bottom: 10px;
+    margin-top: 0;
 }
 
 .titre-gauche {
-    font-size: 2.5em;
-    color: var(--rose-principal);
+    font-size: 2.6em;
+    font-weight: 800;
+    color: var(--rose-pop);
     margin-bottom: 20px;
+    margin-top: 0;
 }
 
 .sous-titre, .mini {
     text-align: center;
     display: block;
     font-size: 1.1em;
-    color: var(--gris-texte);
-    margin-bottom: 40px;
+    color: var(--light-grey);
+    margin-bottom: 50px;
 }
 
-/* --- GRILLE DES DONUTS --- */
+/* --- GRILLE DES PRODUITS --- */
 .grid-donuts {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 30px;
+    gap: 35px;
 }
 
 .card-donut {
     background-color: white;
-    border-radius: 12px;
+    border-radius: 16px;
     overflow: hidden;
-    padding: 20px;
+    padding: 25px;
     text-align: center;
-    box-shadow: 0 5px 15px rgba(255, 101, 132, 0.05);
-    border: 1px solid rgba(255, 101, 132, 0.05);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+    border: 1px solid rgba(255, 71, 126, 0.05);
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
 .card-donut:hover {
     transform: translateY(-8px);
-    box-shadow: 0 12px 24px rgba(255, 101, 132, 0.12);
+    box-shadow: 0 15px 30px rgba(255, 71, 126, 0.12);
 }
 
 .img-wrapper {
     width: 100%;
-    height: 200px;
-    border-radius: 8px;
+    height: 210px;
+    border-radius: 12px;
     overflow: hidden;
-    margin-bottom: 15px;
+    margin-bottom: 20px;
 }
 
 .img-wrapper img {
@@ -200,21 +203,22 @@ a {
 }
 
 .card-donut h3 {
-    margin: 10px 0 5px 0;
-    font-size: 1.3em;
+    margin: 10px 0;
+    font-size: 1.4em;
+    font-weight: 700;
 }
 
 .card-donut p {
-    color: var(--gris-texte);
+    color: var(--light-grey);
     font-size: 0.95em;
-    margin-bottom: 15px;
-    height: 40px;
+    margin-bottom: 20px;
+    line-height: 1.4;
 }
 
 .prix {
-    font-weight: bold;
-    color: var(--rose-principal);
-    font-size: 1.2em;
+    font-weight: 800;
+    color: var(--rose-pop);
+    font-size: 1.3em;
 }
 
 /* --- OFFRES SPECIALES --- */
@@ -223,7 +227,7 @@ a {
     justify-content: center;
     gap: 30px;
     flex-wrap: wrap;
-    max-width: 1000px;
+    max-width: 900px;
     margin: 0 auto;
 }
 
@@ -231,75 +235,49 @@ a {
     background-color: white;
     flex: 1;
     min-width: 280px;
-    padding: 40px 20px;
-    border-radius: 12px;
-    border: 2px dashed var(--rose-principal);
+    padding: 40px 25px;
+    border-radius: 16px;
+    border: 2.5px dashed var(--rose-pop);
     text-align: center;
-    transition: transform 0.3s ease;
-}
-
-.card-offre:hover {
-    transform: scale(1.03);
 }
 
 .prix-offre {
     display: block;
-    font-size: 1.4em;
-    font-weight: bold;
-    color: var(--rose-sombre);
-    margin-top: 15px;
+    font-size: 1.6em;
+    font-weight: 800;
+    color: var(--rose-hover);
+    margin-top: 20px;
 }
 
-/* --- SECTION HISTOIRE --- */
-.histoire-wrapper {
+/* --- SECTION CONCEPT --- */
+.concept-wrapper {
     display: flex;
     align-items: center;
     gap: 50px;
     flex-wrap: wrap;
 }
 
-.histoire-texte {
+.concept-texte {
     flex: 1;
     min-width: 300px;
     font-size: 1.1em;
     line-height: 1.6;
 }
 
-.histoire-img {
+.concept-img {
     flex: 1;
     min-width: 300px;
 }
 
 .img-frame {
-    border-radius: 15px;
+    border-radius: 20px;
     overflow: hidden;
-    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.06);
 }
 
 .img-frame img {
     width: 100%;
     display: block;
-}
-
-/* --- SECTION AVIS --- */
-.container-avis {
-    display: flex;
-    gap: 25px;
-    justify-content: center;
-    flex-wrap: wrap;
-}
-
-.card-avis {
-    background-color: white;
-    padding: 30px;
-    border-radius: 12px;
-    width: 400px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
-}
-
-.texte-avis {
-    font-style: italic;
-    color: var(--gris-texte);
 }
 
 /* --- FORMULAIRE DE CONTACT --- */
@@ -310,12 +288,12 @@ a {
 
 fieldset {
     background-color: white;
-    border: 1px solid rgba(255, 101, 132, 0.2);
-    border-radius: 15px;
+    border: 1px solid rgba(255, 71, 126, 0.15);
+    border-radius: 20px;
     width: 100%;
-    max-width: 500px;
-    padding: 30px;
-    box-shadow: 0 8px 20px rgba(255, 101, 132, 0.04);
+    max-width: 480px;
+    padding: 35px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.02);
 }
 
 .form-group {
@@ -325,22 +303,23 @@ fieldset {
 fieldset label {
     display: block;
     font-weight: 600;
-    margin-bottom: 5px;
+    margin-bottom: 8px;
 }
 
 fieldset input, fieldset textarea {
     width: 100%;
-    padding: 12px;
-    border: 1px solid #e2d9db;
-    border-radius: 8px;
-    background-color: var(--blanc-pur);
+    padding: 14px;
+    border: 1px solid #e5dec1;
+    border-radius: 10px;
+    background-color: var(--blanc-lumineux);
     box-sizing: border-box;
     font-family: inherit;
+    font-size: 0.95em;
 }
 
 fieldset input:focus, fieldset textarea:focus {
     outline: none;
-    border-color: var(--rose-principal);
+    border-color: var(--rose-pop);
 }
 
 textarea {
@@ -348,28 +327,28 @@ textarea {
 }
 
 #envoi {
-    background-color: var(--rose-principal);
+    background-color: var(--rose-pop);
     border: none;
     color: white;
-    border-radius: 25px;
-    padding: 12px;
+    border-radius: 30px;
+    padding: 14px;
     width: 100%;
     font-weight: bold;
     font-size: 1em;
     cursor: pointer;
-    box-shadow: 0 4px 12px rgba(255, 101, 132, 0.2);
-    transition: background-color 0.3s;
+    box-shadow: 0 5px 15px rgba(255, 71, 126, 0.2);
+    margin-top: 10px;
 }
 
 #envoi:hover {
-    background-color: var(--rose-sombre);
+    background-color: var(--rose-hover);
 }
 
 /* --- FOOTER --- */
 footer {
-    background-color: #23191a;
-    color: #fceef1;
-    padding: 60px 20px 20px 20px;
+    background-color: #140f10;
+    color: #f7eff0;
+    padding: 60px 20px 30px 20px;
 }
 
 .footer-content {
@@ -383,37 +362,38 @@ footer {
 
 .footer-box {
     flex: 1;
-    min-width: 200px;
+    min-width: 220px;
 }
 
 .footer-box h4 {
-    color: var(--rose-principal);
+    color: var(--rose-pop);
     font-size: 1.2em;
     margin-bottom: 15px;
+    margin-top: 0;
 }
 
 .footer-box a {
-    color: #c4b4b6;
+    color: #bfaeb0;
 }
 
 .footer-box a:hover {
-    color: var(--rose-principal);
+    color: var(--rose-pop);
 }
 
 .footer-bottom {
     text-align: center;
-    margin-top: 40px;
-    padding-top: 20px;
-    border-top: 1px solid #382c2d;
+    margin-top: 50px;
+    padding-top: 25px;
+    border-top: 1px solid #292022;
     font-size: 0.9em;
-    color: #8c7d80;
+    color: #7a6e70;
 }
 
-/* --- ANIMATIONS SCROLL TRIGGER (INTERSECTION OBSERVER) --- */
+/* --- ANIMATIONS AU SCROLL SMOOTH (FADE-IN EFFECT) --- */
 @keyframes fadeInUp {
     from {
         opacity: 0;
-        transform: translateY(30px);
+        transform: translateY(25px);
     }
     to {
         opacity: 1;
@@ -423,12 +403,11 @@ footer {
 
 .fade-in {
     opacity: 0;
-    transition: none; /* L'animation gère la transition */
 }
 
-/* Classe injectée par JavaScript au scroll */
+/* Déclenché dynamiquement par le JS */
 .fade-in.active {
-    animation: fadeInUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+    animation: fadeInUp 0.7s cubic-bezier(0.215, 0.610, 0.355, 1) forwards;
 }
 
 /* --- RESPONSIVE MOBILE --- */
@@ -449,6 +428,6 @@ footer {
     }
     .hero-section {
         height: auto;
-        padding: 100px 20px;
+        padding: 120px 20px 60px 20px;
     }
 }
